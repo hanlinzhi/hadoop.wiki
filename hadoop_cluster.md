@@ -1,7 +1,3 @@
-
-
-
-
 修改主机名：vi /etc/sysconfig/network
 修改主机名和IP的映射关系：vim /etc/hosts
 java安装
@@ -530,9 +526,3 @@ root#chkconfig ip6tables off
 4.master小写
 
 cd /usr/local/spark-1.1.0-bin-hadoop2.42 bin/run-example SparkPi
-
-
-
-   
-
-
