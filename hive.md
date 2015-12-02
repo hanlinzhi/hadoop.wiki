@@ -28,11 +28,10 @@ Without these tests, there is no birth of these drugs[drʌgz] .
 People treat [trit] animals as food，
 We let the animals give us a guard [ɡɑrd] .
 We let the animals comfort ['kʌmfɚt] the patient ['peʃnt]，
-We have a dog looking for a bomb in a very bad environment [ɪn'vaɪrənmənt] .
+We have a dog looking for a bomb in a very bad environment [ɪn'vaɪrənmənt] .At any time, they may lose their lives.
 And animal tests are just one of them.
 
 are you  dare [deə]  to eat without the animal experiments.
-
 
 
 
