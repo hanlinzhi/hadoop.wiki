@@ -17,11 +17,12 @@ We will soon see the test results and Save more patients  [riːprə'djuːs]
 To know the impact of on our lives and on our children's lives
 
 
-2003['θaʊznd] , SARS Animal test ，	Doctors choose 18 [,e'tin]  healthy ['hɛlθi]  monkeys as an test model，Eventually[ɪ'ventʃʊəlɪ] developed[dɪ'veləpt] a SARS vaccine [væk'sin] .	
+2003['θaʊznd] , SARS Animal test ，	Doctors choose 18 [,e'tin]  healthy ['hɛlθi]  monkeys as an test model，Eventually[ɪ'ventʃʊəlɪ] developed[dɪ'veləpt] a SARS vaccine [væk'sin] .	If not, he will continue to kill more people
 The treatment ['tritmənt]  of diabetes [,daɪə'bitiz]  , insulin ['ɪnsəlɪn], is the test of the dog.
 Children's paralysis [pə'ræləsɪs] , is in the monkey who got this disease [dɪ'ziz]  do research
 Kidney ['kɪdnɪ]  transplant  [træns'plænt] surgery ['sɝdʒəri] , the first object is a dog
 And leukemia [lʊ'kimɪə]  , antibiotics [,æntɪbaɪ'ɑtɪks]  , anesthetic [,ænɪs'θɛtɪk], and so on.
+These results are obtained  [əb'teɪnd]  through animal experiments.
 Without these tests, there is no birth of these drugs[drʌgz] .
 
 People treat [trit] animals as food，
@@ -31,7 +32,6 @@ We have a dog looking for a bomb in a very bad environment [ɪn'vaɪrənmənt] .
 And animal tests are just one of them.
 
 are you  dare [deə]  to eat without the animal experiments.
-
 
 
 
